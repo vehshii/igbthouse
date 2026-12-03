@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Track Your Order — ComfortNest</title>
+<meta name="description" content="Track your ComfortNest order — enter your Order ID to see the current status.">
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="topbar">🌸 Advance Payment • Delivery All Over Pakistan • Every Order Confirmed Personally on WhatsApp 🌸</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="ComfortNest logo">
+      <span><span class="bname">ComfortNest</span><br><span class="btag">Ladies Undergarments • Nightwear</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="track.html" class="active">Track Order</a>
+      <a href="cart.html" class="cart-link">Cart 🛍️<span class="cart-count" style="display:none">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block" style="padding-top:1.4rem">
+    <div class="sec-head"><h2>Track Your Order</h2></div>
+    <p class="sec-sub">Enter the Order ID you received when you placed your order (it looks like <b>CN-XXXXXXX</b>).</p>
+
+    <form class="order-form" id="track-form" style="margin-top:0">
+      <label for="f-order-id">Order ID</label>
+      <input type="text" id="f-order-id" name="order_id" placeholder="e.g. CN-MXYZ123" style="text-transform:uppercase">
+      <button type="submit" class="btn btn-rose" style="width:100%;margin-top:1rem">Check Status</button>
+    </form>
+
+    <div class="track-box" id="track-result" style="display:none"></div>
+
+    <div class="note-box">
+      Need help? Message us on WhatsApp with your Order ID and we will update you right away. 📦
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <div class="fbrand">
+        <img src="assets/logo.webp" alt="ComfortNest">
+        <div><h4 style="margin:0">ComfortNest</h4><small>Ladies Undergarments • Nightwear</small></div>
+      </div>
+      <p style="font-size:.9rem;margin-top:.6rem">Comfort-first essentials, delivered discreetly all over Pakistan. We confirm every order personally on WhatsApp.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="products.html?cat=bra-sets">Bra Sets</a></li>
+        <li><a href="products.html?cat=night-dress">Night Dress / Nighty</a></li>
+        <li><a href="products.html?cat=thermal-suit">Thermal Suit</a></li>
+        <li><a href="products.html?cat=boxers-mens">Boxers &amp; Men's Cotton</a></li>
+        <li><a href="products.html?cat=camisole-sports">Lace Camisole &amp; Sports Bra</a></li>
+        <li><a href="products.html?cat=shapewear">Shapewear</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="track.html">Track Your Order</a></li>
+        <li><a href="cart.html">Your Cart</a></li>
+        <li><a href="products.html">All Products</a></li>
+      </ul>
+      <p style="font-size:.88rem;margin-top:.6rem">Payment: advance via bank / mobile account — confirmed on WhatsApp before dispatch. No hidden charges.</p>
+    </div>
+  </div>
+  <div class="copyright">© <span data-year></span> ComfortNest — Made with care in Pakistan</div>
+</footer>
+
+<a class="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="assets/products.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
