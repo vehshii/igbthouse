@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout — ComfortNest</title>
+<meta name="description" content="ComfortNest checkout — enter your details, review your order and place it. Advance payment confirmed on WhatsApp.">
+<link rel="icon" href="assets/logo.webp">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<div class="topbar">🌸 Advance Payment • Delivery All Over Pakistan • Every Order Confirmed Personally on WhatsApp 🌸</div>
+
+<header class="site">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.webp" alt="ComfortNest logo">
+      <span><span class="bname">ComfortNest</span><br><span class="btag">Ladies Undergarments • Nightwear</span></span>
+    </a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="track.html">Track Order</a>
+      <a href="cart.html" class="cart-link">Cart 🛍️<span class="cart-count" style="display:none">0</span></a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="block" style="padding-top:1.4rem">
+    <div class="sec-head"><h2>Checkout</h2></div>
+
+    <div id="checkout-main">
+      <div class="summary-box" id="checkout-summary" style="margin-top:0"></div>
+
+      <form class="order-form" id="checkout-form" novalidate>
+        <h3 style="color:var(--rose-dark)">Your Details</h3>
+
+        <label for="f-name">Full Name *</label>
+        <input type="text" id="f-name" name="name" placeholder="e.g. Fatima Khan" autocomplete="name">
+        <div class="field-err" id="err-name">Please enter your full name.</div>
+
+        <label for="f-phone">Mobile Number (WhatsApp) *</label>
+        <input type="tel" id="f-phone" name="phone" placeholder="03XX-XXXXXXX" autocomplete="tel">
+        <div class="field-err" id="err-phone">Please enter a valid Pakistani mobile number (03XXXXXXXXX).</div>
+
+        <label for="f-city">City *</label>
+        <input type="text" id="f-city" name="city" placeholder="e.g. Faisalabad" autocomplete="address-level2">
+        <div class="field-err" id="err-city">Please enter your city.</div>
+
+        <label for="f-address">Complete Address *</label>
+        <textarea id="f-address" name="address" rows="3" placeholder="House, street, area, nearest landmark"></textarea>
+        <div class="field-err" id="err-address">Please enter your complete address.</div>
+
+        <label for="f-note">Note (optional)</label>
+        <input type="text" id="f-note" name="note" placeholder="Anything we should know?">
+
+        <div class="note-box">
+          💳 <b>Payment — Advance:</b> After you place the order, we confirm your size, the price and the
+          total on WhatsApp. You send the advance (bank / JazzCash / Easypaisa), and we dispatch your
+          parcel the same or next working day. Discreet packing, always.
+        </div>
+
+        <button type="submit" class="btn btn-rose" style="width:100%;margin-top:1rem">Review My Order →</button>
+      </form>
+
+      <div class="summary-box" id="order-review" style="display:none">
+        <h3 style="color:var(--rose-dark);margin-bottom:.6rem">Review Your Order</h3>
+        <div id="review-body"></div>
+        <button class="btn btn-gold" id="place-order-btn" style="width:100%;margin-top:1rem">Place Order ✓</button>
+        <p style="font-size:.83rem;color:var(--muted);margin-top:.5rem;text-align:center">Placing the order does not charge you — payment is confirmed on WhatsApp first.</p>
+      </div>
+    </div>
+
+    <div class="success-box" id="order-success" style="display:none">
+      <div style="font-size:2.2rem">🌸</div>
+      <h3>Order Placed — Thank You!</h3>
+      <p>Your Order ID is:</p>
+      <div class="order-id-chip" id="success-order-id"></div>
+      <p id="success-text"></p>
+      <div class="btn-row" style="margin-top:1rem">
+        <a class="btn btn-wa" id="success-wa-btn" href="#" target="_blank" rel="noopener" style="display:none">Send Order on WhatsApp</a>
+        <a class="btn btn-ghost" id="success-track-link" href="track.html">Track Your Order</a>
+        <a class="btn btn-rose" href="products.html">Continue Shopping</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <div class="fbrand">
+        <img src="assets/logo.webp" alt="ComfortNest">
+        <div><h4 style="margin:0">ComfortNest</h4><small>Ladies Undergarments • Nightwear</small></div>
+      </div>
+      <p style="font-size:.9rem;margin-top:.6rem">Comfort-first essentials, delivered discreetly all over Pakistan. We confirm every order personally on WhatsApp.</p>
+    </div>
+    <div>
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="products.html?cat=bra-sets">Bra Sets</a></li>
+        <li><a href="products.html?cat=night-dress">Night Dress / Nighty</a></li>
+        <li><a href="products.html?cat=thermal-suit">Thermal Suit</a></li>
+        <li><a href="products.html?cat=boxers-mens">Boxers &amp; Men's Cotton</a></li>
+        <li><a href="products.html?cat=camisole-sports">Lace Camisole &amp; Sports Bra</a></li>
+        <li><a href="products.html?cat=shapewear">Shapewear</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Help</h4>
+      <ul>
+        <li><a href="track.html">Track Your Order</a></li>
+        <li><a href="cart.html">Your Cart</a></li>
+        <li><a href="products.html">All Products</a></li>
+      </ul>
+      <p style="font-size:.88rem;margin-top:.6rem">Payment: advance via bank / mobile account — confirmed on WhatsApp before dispatch. No hidden charges.</p>
+    </div>
+  </div>
+  <div class="copyright">© <span data-year></span> ComfortNest — Made with care in Pakistan</div>
+</footer>
+
+<a class="wa-float" href="#" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+
+<script src="assets/products.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
