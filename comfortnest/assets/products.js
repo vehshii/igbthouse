@@ -30,74 +30,74 @@ const CATEGORIES = [
 ];
 
 /* ---------------- Products (12 demo — 2 per category) ----------------
-   image: abhi khaali hai → site CSS placeholder block dikhayegi.
-   Asal photo aane par:  image: "assets/products/<file>.jpg"  set kar dena.
+   image: abhi DEMO tasveerein lagi hain (assets/products/cn-XX.jpg).
+   Asal supplier photo aane par usi file ko replace kar dena — naam wahi rahe.
 --------------------------------------------------------------------- */
 const PRODUCTS = [
   /* --- Bra Sets --- */
   {
     id: "cn-01", name: "Everyday Comfort T-Shirt Bra Set", category: "bra-sets",
-    sizes: ["32", "34", "36", "38", "40"], badge: "BEST SELLER", tone: 1, image: "",
+    sizes: ["32", "34", "36", "38", "40"], badge: "BEST SELLER", tone: 1, image: "assets/products/cn-01.jpg",
     desc: "Soft padded T-shirt bra with matching brief. Smooth under clothes, gentle on skin — made for all-day wear."
   },
   {
     id: "cn-02", name: "Premium Lace Padded Bra Set", category: "bra-sets",
-    sizes: ["32", "34", "36", "38"], badge: "NEW", tone: 2, image: "",
+    sizes: ["32", "34", "36", "38"], badge: "NEW", tone: 2, image: "assets/products/cn-02.jpg",
     desc: "Elegant lace detailing with light padding and a comfortable underband. Pretty, supportive and breathable."
   },
   /* --- Night Dress / Nighty --- */
   {
     id: "cn-03", name: "Cotton 2-Piece Night Dress Set", category: "night-dress",
-    sizes: ["M", "L", "XL"], badge: "BEST SELLER", tone: 3, image: "",
+    sizes: ["M", "L", "XL"], badge: "BEST SELLER", tone: 3, image: "assets/products/cn-03.jpg",
     desc: "Pure cotton two-piece night suit — top and trouser. Cool, loose and easy for a full night's rest."
   },
   {
     id: "cn-04", name: "Soft Satin Nighty", category: "night-dress",
-    sizes: ["M", "L", "XL"], badge: "NEW", tone: 4, image: "",
+    sizes: ["M", "L", "XL"], badge: "NEW", tone: 4, image: "assets/products/cn-04.jpg",
     desc: "Silky satin nighty with a soft fall and delicate straps. Light, smooth and lovely to wear."
   },
   /* --- Thermal Suit --- */
   {
     id: "cn-05", name: "Ladies Thermal Suit — Top & Trouser", category: "thermal-suit",
-    sizes: ["M", "L", "XL"], badge: "", tone: 5, image: "",
+    sizes: ["M", "L", "XL"], badge: "", tone: 5, image: "assets/products/cn-05.jpg",
     desc: "Warm brushed-inner thermal set for the winter season. Snug fit that layers easily under clothes."
   },
   {
     id: "cn-06", name: "Men's Thermal Suit Set", category: "thermal-suit",
-    sizes: ["M", "L", "XL", "XXL"], badge: "", tone: 6, image: "",
+    sizes: ["M", "L", "XL", "XXL"], badge: "", tone: 6, image: "assets/products/cn-06.jpg",
     desc: "Full thermal set for men — warm inner layer for cold days and nights, soft against the skin."
   },
   /* --- Boxers & Men's Cotton --- */
   {
     id: "cn-07", name: "Men's Cotton Boxer Shorts — Pack of 2", category: "boxers-mens",
-    sizes: ["M", "L", "XL", "XXL"], badge: "BEST SELLER", tone: 2, image: "",
+    sizes: ["M", "L", "XL", "XXL"], badge: "BEST SELLER", tone: 2, image: "assets/products/cn-07.jpg",
     desc: "Breathable pure-cotton boxers with a soft elastic waistband. Everyday comfort, pack of two."
   },
   {
     id: "cn-08", name: "Men's Cotton Trunks — Pack of 3", category: "boxers-mens",
-    sizes: ["M", "L", "XL", "XXL"], badge: "", tone: 1, image: "",
+    sizes: ["M", "L", "XL", "XXL"], badge: "", tone: 1, image: "assets/products/cn-08.jpg",
     desc: "Stretch-cotton trunks with a supportive fit. Value pack of three for daily wear."
   },
   /* --- Lace Camisole & Sports Bra --- */
   {
     id: "cn-09", name: "Lace Camisole Top", category: "camisole-sports",
-    sizes: ["S", "M", "L"], badge: "NEW", tone: 4, image: "",
+    sizes: ["S", "M", "L"], badge: "NEW", tone: 4, image: "assets/products/cn-09.jpg",
     desc: "Delicate lace camisole with adjustable straps. Wear it on its own or as a soft inner layer."
   },
   {
     id: "cn-10", name: "Seamless Sports Bra", category: "camisole-sports",
-    sizes: ["S", "M", "L", "XL"], badge: "", tone: 3, image: "",
+    sizes: ["S", "M", "L", "XL"], badge: "", tone: 3, image: "assets/products/cn-10.jpg",
     desc: "Seamless, wire-free sports bra with removable pads. Support without digging in — gym or home."
   },
   /* --- Shapewear --- */
   {
     id: "cn-11", name: "High-Waist Tummy Control Shapewear", category: "shapewear",
-    sizes: ["M", "L", "XL"], badge: "", tone: 5, image: "",
+    sizes: ["M", "L", "XL"], badge: "", tone: 5, image: "assets/products/cn-11.jpg",
     desc: "High-waist shaping brief that smooths the tummy and waist. Firm support, comfortable all day."
   },
   {
     id: "cn-12", name: "Seamless Body Shaper Brief", category: "shapewear",
-    sizes: ["M", "L", "XL"], badge: "NEW", tone: 6, image: "",
+    sizes: ["M", "L", "XL"], badge: "NEW", tone: 6, image: "assets/products/cn-12.jpg",
     desc: "Seamless body-shaper brief for a smooth silhouette under any outfit. No lines, no rolling."
   }
 ];
