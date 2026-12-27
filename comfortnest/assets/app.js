@@ -69,8 +69,7 @@
         '<h3><a href="product.html?id=' + p.id + '">' + p.name + "</a></h3>" +
         cnPriceHTML(p) +
         '<div class="card-actions">' +
-          '<a class="btn btn-rose" href="product.html?id=' + p.id + '">View</a>' +
-          '<a class="btn btn-wa" target="_blank" rel="noopener" href="' + waAskPrice(p) + '">WhatsApp</a>' +
+          '<a class="btn btn-rose" href="product.html?id=' + p.id + '">Order Now</a>' +
         "</div>" +
       "</div></article>";
   }
