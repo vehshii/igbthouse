@@ -52,7 +52,10 @@
   /* ---------------- Product card ---------------- */
   function placeholderHTML(p, extraClass) {
     if (p.image) {
-      return '<div class="ph ' + (extraClass || "") + '"><img src="' + p.image + '" alt="' + p.name + '"></div>';
+      return '<div class="ph ' + (extraClass || "") + '">' +
+        (p.badge ? '<span class="badge' + (p.badge === "NEW" ? " new" : "") + '">' + p.badge + "</span>" : "") +
+        '<span class="badge demo-badge">DEMO PHOTO</span>' +
+        '<img src="' + p.image + '" alt="' + p.name + '" loading="lazy"></div>';
     }
     return '<div class="ph tone-' + (p.tone || 1) + " " + (extraClass || "") + '">' +
       (p.badge ? '<span class="badge' + (p.badge === "NEW" ? " new" : "") + '">' + p.badge + "</span>" : "") +
